@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>புத்தாண்டு வாழ்த்துக்கள் 🌸 Tamil New Year 2025</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --gold: #f0a500;
+      --gold-light: #ffd166;
+      --deep-red: #8b1a1a;
+      --coral: #e05c5c;
+      --cream: #fff8ee;
+      --saffron: #ff8c00;
+      --green: #2d6a4f;
+      --text-dark: #1a1a1a;
+      --text-mid: #444;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* ── KOLAM CANVAS ── */
+    #kolam-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.07;
+    }
+
+    /* ── FLOATING PETALS ── */
+    .petal {
+      position: fixed;
+      top: -60px;
+      font-size: 1.4rem;
+      animation: fall linear infinite;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.75;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-60px) rotate(0deg);
+        opacity: 0.8;
+      }
+
+      100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 24px;
+      text-align: center;
+    }
+
+    /* ════════════════════════════════
+       HERO SECTION
+    ════════════════════════════════ */
+    #hero {
+      background: linear-gradient(160deg, #fff1cc 0%, #ffe8c0 40%, #ffd6a5 100%);
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .hero-ornament {
+      font-size: clamp(3rem, 10vw, 5.5rem);
+      animation: pulse-glow 3s ease-in-out infinite;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    @keyframes pulse-glow {
+
+      0%,
+      100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 8px rgba(240, 165, 0, 0.4));
+      }
+
+      50% {
+        transform: scale(1.08);
+        filter: drop-shadow(0 0 20px rgba(240, 165, 0, 0.9));
+      }
+    }
+
+    .tamil-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 8vw, 5rem);
+      color: var(--deep-red);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .year-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--gold), var(--saffron));
+      color: #fff;
+      font-weight: 700;
+      font-size: clamp(1rem, 3vw, 1.35rem);
+      padding: 8px 28px;
+      border-radius: 50px;
+      margin: 16px 0 24px;
+      letter-spacing: 2px;
+      box-shadow: 0 4px 24px rgba(240, 165, 0, 0.4);
+      animation: shimmer 2.5s infinite alternate;
+    }
+
+    @keyframes shimmer {
+      from {
+        box-shadow: 0 4px 24px rgba(240, 165, 0, 0.4);
+      }
+
+      to {
+        box-shadow: 0 4px 40px rgba(255, 140, 0, 0.8);
+      }
+    }
+
+    .hero-sub {
+      font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+      color: var(--text-mid);
+      max-width: 500px;
+      line-height: 1.7;
+    }
+
+    .scroll-hint {
+      margin-top: 36px;
+      font-size: 0.8rem;
+      color: var(--gold);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      animation: bounce 2s ease-in-out infinite;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(8px);
+      }
+    }
+
+    .scroll-hint::after {
+      content: " ↓";
+    }
+
+    /* ════════════════════════════════
+       SIGNIFICANCE SECTION
+    ════════════════════════════════ */
+    #significance {
+      background: linear-gradient(160deg, #fff8ee 0%, #fef3e2 100%);
+      border-bottom: 3px solid rgba(240, 165, 0, 0.3);
+    }
+
+    .section-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--saffron);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      color: var(--deep-red);
+      margin-bottom: 20px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      width: 100%;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 24px rgba(240, 165, 0, 0.12);
+      border: 1.5px solid rgba(240, 165, 0, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 40px rgba(240, 165, 0, 0.25);
+    }
+
+    .card-icon {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: var(--deep-red);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--text-mid);
+      line-height: 1.65;
+    }
+
+    /* ════════════════════════════════
+       WISHES SECTION
+    ════════════════════════════════ */
+    #wishes {
+      background: linear-gradient(160deg, #8b1a1a 0%, #a52a2a 50%, #8b1a1a 100%);
+      color: #fff;
+    }
+
+    .wishes-quote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1.4rem, 4vw, 2.4rem);
+      max-width: 700px;
+      line-height: 1.5;
+      color: var(--gold-light);
+      margin-bottom: 30px;
+    }
+
+    .wishes-body {
+      font-size: clamp(0.92rem, 2.5vw, 1.05rem);
+      max-width: 560px;
+      line-height: 1.85;
+      color: rgba(255, 255, 255, 0.88);
+      margin-bottom: 20px;
+    }
+
+    .divider {
+      width: 80px;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 20px auto;
+      border-radius: 2px;
+    }
+
+    /* ════════════════════════════════
+       REVEAL SECTION
+    ════════════════════════════════ */
+    #reveal {
+      background: linear-gradient(160deg, #fff8ee 0%, #fef3e2 100%);
+    }
+
+    .reveal-box {
+      background: #fff;
+      border-radius: 24px;
+      padding: clamp(30px, 6vw, 56px) clamp(24px, 6vw, 56px);
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 8px 48px rgba(240, 165, 0, 0.18);
+      border: 2px solid rgba(240, 165, 0, 0.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .reveal-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--saffron), var(--coral), var(--gold));
+      background-size: 300% 100%;
+      animation: rainbow-bar 3s linear infinite;
+    }
+
+    @keyframes rainbow-bar {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      100% {
+        background-position: 300% 50%;
+      }
+    }
+
+    .reveal-question {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.5rem, 4.5vw, 2rem);
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .reveal-sub {
+      font-size: 0.88rem;
+      color: #888;
+      margin-bottom: 30px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 40px;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      letter-spacing: 0.5px;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-yes {
+      background: linear-gradient(135deg, var(--gold), var(--saffron));
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(240, 165, 0, 0.4);
+    }
+
+    .btn-yes:hover {
+      box-shadow: 0 6px 30px rgba(240, 165, 0, 0.6);
+    }
+
+    .btn-no {
+      background: #f5f5f5;
+      color: #666;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .btn-no:hover {
+      background: #ececec;
+    }
+
+    /* ── SURPRISE PANEL ── */
+    #surprise-panel {
+      display: none;
+      margin-top: 28px;
+      animation: slide-up 0.5s ease forwards;
+    }
+
+    @keyframes slide-up {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .surprise-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.3rem, 4vw, 1.8rem);
+      color: var(--deep-red);
+      margin-bottom: 6px;
+    }
+
+    .surprise-sub {
+      font-size: 0.88rem;
+      color: #777;
+      margin-bottom: 22px;
+    }
+
+    .cred-block {
+      background: linear-gradient(135deg, #fff8ee, #fff1d6);
+      border: 1.5px solid rgba(240, 165, 0, 0.3);
+      border-radius: 14px;
+      padding: 20px 22px;
+      text-align: left;
+      margin-bottom: 18px;
+    }
+
+    .cred-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--saffron);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .cred-value {
+      font-size: clamp(0.88rem, 2.5vw, 1rem);
+      font-weight: 600;
+      color: var(--text-dark);
+      word-break: break-all;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .copy-btn {
+      background: none;
+      border: 1.5px solid var(--gold);
+      color: var(--gold);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s, color 0.2s;
+      flex-shrink: 0;
+    }
+
+    .copy-btn:hover {
+      background: var(--gold);
+      color: #fff;
+    }
+
+    .portfolio-link-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--deep-red), var(--coral));
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 20px rgba(139, 26, 26, 0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+      margin-top: 6px;
+    }
+
+    .portfolio-link-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(139, 26, 26, 0.5);
+    }
+
+    /* ── NO PANEL ── */
+    #no-panel {
+      display: none;
+      margin-top: 22px;
+      animation: slide-up 0.4s ease forwards;
+    }
+
+    .no-text {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: #999;
+    }
+
+    /* ════════════════════════════════
+       FOOTER
+    ════════════════════════════════ */
+    footer {
+      background: var(--deep-red);
+      color: rgba(255, 255, 255, 0.65);
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 0.82rem;
+      position: relative;
+      z-index: 2;
+      letter-spacing: 0.5px;
+    }
+
+    footer span {
+      color: var(--gold-light);
+    }
+
+    /* ── CONFETTI ── */
+    .confetti-piece {
+      position: fixed;
+      top: -20px;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      animation: confetti-fall linear forwards;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    @keyframes confetti-fall {
+      0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+    /* ── RESPONSIVENESS ── */
+    @media (max-width: 480px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .btn-group {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .btn {
+        width: 100%;
+        max-width: 280px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Decorative Kolam canvas -->
+  <canvas id="kolam-canvas"></canvas>
+
+  <!-- ════ HERO ════ -->
+  <section id="hero">
+    <span class="hero-ornament">🌸</span>
+    <div
+      style="font-size:clamp(1.1rem,3.5vw,1.4rem); color:var(--saffron); font-weight:600; letter-spacing:2px; margin-bottom:10px;">
+      புத்தாண்டு வாழ்த்துக்கள்
+    </div>
+    <h1 class="tamil-title">Happy Tamil<br>New Year!</h1>
+    <div class="year-badge">🪔 PUTHANDU 2026 🪔</div>
+    <p class="hero-sub">
+      Welcome the Tamil month of <strong>Chithirai</strong> — a time of new beginnings,
+      joy, and beautiful possibilities. 🌺
+    </p>
+    <div class="scroll-hint">Scroll to explore</div>
+  </section>
+
+  <!-- ════ SIGNIFICANCE ════ -->
+  <section id="significance">
+    <div class="section-tag">🌿 The Festival</div>
+    <h2 class="section-title">What is Puthandu?</h2>
+    <p style="max-width:580px; color:var(--text-mid); line-height:1.8; font-size:clamp(0.9rem,2.5vw,1rem);">
+      Puthandu marks the first day of the Tamil calendar. Celebrated on the 14th of April,
+      it is a day of <em>Kani</em> — an auspicious sight of fruits, flowers, gold, and
+      sacred scriptures — representing prosperity for the year ahead. 🌼
+    </p>
+    <div class="cards-grid">
+      <div class="card">
+        <span class="card-icon">🥭</span>
+        <h3>Kani Tradition</h3>
+        <p>Waking up to auspicious sights like mangoes, flowers, gold, and a mirror — the first vision sets the tone for
+          the year.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🎨</span>
+        <h3>Kolam Art</h3>
+        <p>Intricate rice-flour patterns drawn at the threshold to invite Lakshmi and ward off negativity. Art woven
+          into devotion.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🍚</span>
+        <h3>Maanga Pachadi</h3>
+        <p>The iconic sweet-sour-bitter raw mango dish symbolising life's mix of happiness and hardship — all in one
+          bowl.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">✨</span>
+        <h3>New Beginnings</h3>
+        <p>Time to wear new clothes, visit temples, exchange gifts, and write the first page of a brand-new chapter.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ WISHES ════ -->
+  <section id="wishes">
+    <div class="section-tag" style="color:var(--gold-light);">🌸 Heartfelt Wishes</div>
+    <blockquote class="wishes-quote">
+      "May this Puthandu paint your life with colours as vivid as your art."
+    </blockquote>
+    <div class="divider"></div>
+    <p class="wishes-body">
+      Just as the Tamil year begins with hope and the fragrance of jasmine,
+      may your creative journey bloom with every stroke, every line, and every dream
+      you pour onto the canvas. ✦
+    </p>
+    <p class="wishes-body">
+      இனிய தமிழ் புத்தாண்டு நல்வாழ்த்துக்கள்! 🌺<br>
+      <em style="font-size:0.85rem; opacity:0.75;">(Iniya Tamil Puthandu Nalvaazhthukal!)</em>
+    </p>
+    <div style="font-size:2rem; margin-top:10px;">🪔🌸🎨🌼🍀</div>
+  </section>
+
+  <!-- ════ REVEAL ════ -->
+  <section id="reveal">
+    <div class="reveal-box" id="reveal-box">
+      <div class="reveal-question">Are you Nico Robin? 🌸</div>
+      <div class="reveal-sub">Something special awaits if you are…</div>
+
+      <div class="btn-group" id="btn-group">
+        <button class="btn btn-yes" id="btn-yes" onclick="handleYes()">Yes, I am! 🥹</button>
+        <button class="btn btn-no" id="btn-no" onclick="handleNo()">No, I'm not</button>
+      </div>
+
+      <!-- SURPRISE PANEL -->
+      <div id="surprise-panel">
+        <div style="font-size:2rem; margin-bottom:14px;">🎉🌸🎨</div>
+        <div class="surprise-title">Welcome, Nico Robin! 💛</div>
+        <div class="surprise-sub">Your artist sanctuary has been built — just for you. ✨</div>
+
+        <div class="cred-block">
+          <span class="cred-label">🌐 Your Portfolio Website</span>
+          <div class="cred-value">
+            <span id="url-text">medusa-portfolio-5eq2.vercel.app</span>
+            <button class="copy-btn" onclick="copyText('https://medusa-portfolio-5eq2.vercel.app/', this)">Copy</button>
+          </div>
+        </div>
+
+        <div class="cred-block">
+          <span class="cred-label">📧 Admin Email</span>
+          <div class="cred-value">
+            <span id="email-text">nicorobin@medusa.art</span>
+            <button class="copy-btn" onclick="copyText('nicorobin@medusa.art', this)">Copy</button>
+          </div>
+        </div>
+
+        <div class="cred-block">
+          <span class="cred-label">🔑 Admin Password</span>
+          <div class="cred-value">
+            <span id="pass-text">@nicoRobin2007!</span>
+            <button class="copy-btn" onclick="copyText('@nicoRobin2007!', this)">Copy</button>
+          </div>
+        </div>
+
+        <a href="https://medusa-portfolio-5eq2.vercel.app/" target="_blank" class="portfolio-link-btn">
+          🎨 Open My Portfolio →
+        </a>
+
+        <p style="margin-top:18px; font-size:0.82rem; color:#aaa; font-style:italic;">
+          Made with 💛 for you on Tamil New Year 🌸
+        </p>
+      </div>
+
+      <!-- NO PANEL -->
+      <div id="no-panel">
+        <div style="font-size:1.8rem; margin-bottom:10px;">🌸</div>
+        <p class="no-text">That's alright! Wishing you a wonderful Puthandu anyway. 🌺</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FOOTER ════ -->
+  <footer>
+    Made with <span>💛</span> to celebrate Tamil New Year &nbsp;|&nbsp; புத்தாண்டு வாழ்த்துக்கள் 🌸
+  </footer>
+
+  <script>
+    /* ── FLOATING PETALS ── */
+    const petalEmojis = ['🌸', '🌺', '🌼', '🍀', '🌿', '🌹', '🌷'];
+    function createPetal() {
+      const el = document.createElement('div');
+      el.className = 'petal';
+      el.textContent = petalEmojis[Math.floor(Math.random() * petalEmojis.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.fontSize = (0.9 + Math.random() * 1.4) + 'rem';
+      el.style.animationDuration = (6 + Math.random() * 8) + 's';
+      el.style.animationDelay = Math.random() * 4 + 's';
+      document.body.appendChild(el);
+      el.addEventListener('animationend', () => el.remove());
+    }
+    setInterval(createPetal, 700);
+    for (let i = 0; i < 8; i++) setTimeout(createPetal, i * 200);
+
+    /* ── KOLAM CANVAS ── */
+    const canvas = document.getElementById('kolam-canvas');
+    const ctx = canvas.getContext('2d');
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      drawKolam();
+    }
+    function drawKolam() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const cx = canvas.width / 2, cy = canvas.height / 2;
+      ctx.strokeStyle = '#c8860a';
+      ctx.lineWidth = 1.2;
+      for (let r = 30; r <= 260; r += 30) {
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      for (let angle = 0; angle < 360; angle += 30) {
+        const rad = (angle * Math.PI) / 180;
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.lineTo(cx + Math.cos(rad) * 260, cy + Math.sin(rad) * 260);
+        ctx.stroke();
+      }
+      // lotus petals
+      for (let i = 0; i < 8; i++) {
+        const a = (i / 8) * Math.PI * 2;
+        ctx.beginPath();
+        ctx.ellipse(cx + Math.cos(a) * 90, cy + Math.sin(a) * 90, 28, 14, a, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    /* ── REVEAL LOGIC ── */
+    function handleYes() {
+      document.getElementById('btn-group').style.display = 'none';
+      document.getElementById('no-panel').style.display = 'none';
+      const panel = document.getElementById('surprise-panel');
+      panel.style.display = 'block';
+      launchConfetti();
+      setTimeout(launchConfetti, 800);
+      setTimeout(launchConfetti, 1600);
+    }
+
+    function handleNo() {
+      document.getElementById('btn-group').style.display = 'none';
+      document.getElementById('surprise-panel').style.display = 'none';
+      document.getElementById('no-panel').style.display = 'block';
+    }
+
+    /* ── CONFETTI ── */
+    function launchConfetti() {
+      const colors = ['#f0a500', '#ff8c00', '#e05c5c', '#2d6a4f', '#ffd166', '#ff6b6b', '#06d6a0'];
+      for (let i = 0; i < 60; i++) {
+        const el = document.createElement('div');
+        el.className = 'confetti-piece';
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.background = colors[Math.floor(Math.random() * colors.length)];
+        el.style.width = (8 + Math.random() * 8) + 'px';
+        el.style.height = (8 + Math.random() * 8) + 'px';
+        el.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+        el.style.animationDuration = (2 + Math.random() * 2.5) + 's';
+        el.style.animationDelay = Math.random() * 0.5 + 's';
+        document.body.appendChild(el);
+        el.addEventListener('animationend', () => el.remove());
+      }
+    }
+
+    /* ── COPY TO CLIPBOARD ── */
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        btn.style.background = 'var(--gold)';
+        btn.style.color = '#fff';
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.style.background = '';
+          btn.style.color = '';
+        }, 1800);
+      }).catch(() => {
+        // fallback
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
+      });
+    }
+
+    /* ── SCROLL ANIMATIONS ── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.card, .reveal-box').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(30px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+
+</html>
